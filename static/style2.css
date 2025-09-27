@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background-image: url('Imagen1.png');
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+
+  padding-top: 80px; /* Espacio para que el nav fijo no lo tape */
+}
+
+nav {
+  display: flex;
+  justify-content: space-between; /* Vuelto a space-between para separar título y enlaces */
+  align-items: center;
+  padding: 15px 30px;
+  background-color: rgb(14, 190, 14); /* Semitransparente para usar sobre fondo con imagen */
+  color: #fff;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 999;
+}
+
+nav h1 {
+  font-size: 22px;
+}
+
+/* Contenedor para los enlaces */
+.nav-links {
+  display: flex;
+  gap: 10px; /* Espacio reducido entre enlaces (antes era 15px en margin-left) */
+}
+
+nav li {
+  list-style: none;
+  display: inline-block;
+  margin-left: 0; /* Eliminado el margin-left */
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s ease;
+  padding: 5px 10px; /* Añadido padding para mejor click area */
+}
+
+nav a:hover {
+  color: #c8e6c9;
+}
+
+.container {
+  background: white;
+  border: 2px solid #2e7d32;
+  border-radius: 15px;
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 600px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.container h1 {
+  color: #2e7d32;
+  font-size: 28px;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #4CAF50;
+  padding-bottom: 10px;
+  display: inline-block;
+}
+
+.container h3 {
+  color: #2e7d32;
+  font-size: 20px;
+  margin: 25px 0 15px 0;
+}
+
+.container p {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #333;
+  text-align: left;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #4CAF50;
+}
+
+.container p b {
+  color: #2e7d32;
+}
+
+/* Imagen de resultados */
+.container img {
+  border: 3px solid #2e7d32;
+  border-radius: 12px;
+  margin: 15px 0;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.container img:hover {
+  transform: scale(1.05);
+}
+
+/* Enlaces de acción */
+.container a {
+  display: inline-block;
+  margin: 10px 15px;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Botón de WhatsApp */
+.container a[href*="wa.me"] {
+  background: #25D366;
+  color: white;
+  border: 2px solid #25D366;
+}
+
+.container a[href*="wa.me"]:hover {
+  background: #128C7E;
+  border-color: #128C7E;
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Botón de volver */
+.container a[href="/"] {
+  background: #2e7d32;
+  color: white;
+  border: 2px solid #2e7d32;
+}
+
+.container a[href="/"]:hover {
+  background: #1b5e20;
+  border-color: #1b5e20;
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 12px rgba(0,0,0,0.2);
+}
+
+
+/* RESPONSIVE: menú en columna en móviles */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    width: 100%;
+    gap: 5px;
+  }
+
+  .nav-links a {
+    padding: 10px 0;
+    width: 100%;
+  }
+}

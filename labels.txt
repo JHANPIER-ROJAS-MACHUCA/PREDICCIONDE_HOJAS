@@ -1,0 +1,15 @@
+sano
+virus_mosaico
+mancha_bacteriana
+sano
+sano
+tizon_tardio
+tizon_temprano
+acaros_araña
+mancha_bacteriana
+mancha_septoriosis
+moho_hoja
+target_spot
+tizon_tardio
+tizon_temprano
+virus_amarilla
